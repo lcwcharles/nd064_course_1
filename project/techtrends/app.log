@@ -1,0 +1,18 @@
+2026-12-02 16:58:22,069 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://172.25.14.35:3111
+2026-12-02 16:58:22,069 INFO: [33mPress CTRL+C to quit[0m
+2026-12-02 16:58:26,529 INFO: 127.0.0.1 - - [02/Dec/2026 16:58:26] "GET / HTTP/1.1" 200 -
+2026-12-02 16:58:26,599 INFO: 127.0.0.1 - - [02/Dec/2026 16:58:26] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-12-02 16:58:26,648 INFO: 127.0.0.1 - - [02/Dec/2026 16:58:26] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-12-02 16:58:30,784 INFO: 127.0.0.1 - - [02/Dec/2026 16:58:30] "GET /about HTTP/1.1" 200 -
+2026-12-02 16:58:30,802 INFO: 127.0.0.1 - - [02/Dec/2026 16:58:30] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-12-02 16:58:36,593 INFO: 127.0.0.1 - - [02/Dec/2026 16:58:36] "GET / HTTP/1.1" 200 -
+2026-12-02 16:58:36,611 INFO: 127.0.0.1 - - [02/Dec/2026 16:58:36] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-12-02 16:58:43,381 INFO: Metrics request successful
+2026-12-02 16:58:43,382 INFO: 127.0.0.1 - - [02/Dec/2026 16:58:43] "GET /metrics HTTP/1.1" 200 -
+2026-12-02 16:58:46,547 INFO: 127.0.0.1 - - [02/Dec/2026 16:58:46] "GET /1 HTTP/1.1" 200 -
+2026-12-02 16:58:46,563 INFO: 127.0.0.1 - - [02/Dec/2026 16:58:46] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-12-02 16:58:50,682 INFO: Metrics request successful
+2026-12-02 16:58:50,682 INFO: 127.0.0.1 - - [02/Dec/2026 16:58:50] "GET /metrics HTTP/1.1" 200 -

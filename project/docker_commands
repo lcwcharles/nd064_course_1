@@ -15,23 +15,34 @@ docker logs techtrends
 
 ## Logs from the container running the TechTrends application
 # TODO: paste logs from the Docker container 
- * Serving Flask app 'app'
+  * Serving Flask app 'app'
  * Debug mode: off
-2026-11-26 11:08:42,208 INFO: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+2026-12-02 09:14:29,230 INFO: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
  * Running on all addresses (0.0.0.0)
  * Running on http://127.0.0.1:3111
  * Running on http://172.17.0.3:3111
-2026-11-26 11:08:42,208 INFO: Press CTRL+C to quit
-2026-11-26 11:08:53,135 INFO: 172.17.0.1 - - [26/Nov/2026 11:08:53] "GET / HTTP/1.1" 200 -
-2026-11-26 11:08:53,166 INFO: 172.17.0.1 - - [26/Nov/2026 11:08:53] "GET /static/css/main.css HTTP/1.1" 304 -
-2026-11-26 11:08:54,895 INFO: 172.17.0.1 - - [26/Nov/2026 11:08:54] "GET /1 HTTP/1.1" 200 -
-2026-11-26 11:08:54,916 INFO: 172.17.0.1 - - [26/Nov/2026 11:08:54] "GET /static/css/main.css HTTP/1.1" 304 -
-2026-11-26 11:08:59,955 INFO: 172.17.0.1 - - [26/Nov/2026 11:08:59] "GET / HTTP/1.1" 200 -
-2026-11-26 11:08:59,973 INFO: 172.17.0.1 - - [26/Nov/2026 11:08:59] "GET /static/css/main.css HTTP/1.1" 304 -
-[2026-11-26 11:09:04,351] INFO in app: Metrics request successful
-2026-11-26 11:09:04,351 INFO: Metrics request successful
-2026-11-26 11:09:04,351 INFO: 172.17.0.1 - - [26/Nov/2026 11:09:04] "GET /metrics HTTP/1.1" 200 -
-2026-11-26 11:09:33,358 INFO: 172.17.0.1 - - [26/Nov/2026 11:09:33] "GET /2 HTTP/1.1" 200 -
-2026-11-26 11:09:33,377 INFO: 172.17.0.1 - - [26/Nov/2026 11:09:33] "GET /static/css/main.css HTTP/1.1" 304 -
-2026-11-26 11:09:35,182 INFO: 172.17.0.1 - - [26/Nov/2026 11:09:35] "GET / HTTP/1.1" 200 -
-2026-11-26 11:09:35,201 INFO: 172.17.0.1 - - [26/Nov/2026 11:09:35] "GET /static/css/main.css HTTP/1.1" 304 -
+2026-12-02 09:14:29,230 INFO: Press CTRL+C to quit
+2026-12-02 09:15:02,409 INFO: 172.17.0.1 - - [02/Dec/2026 09:15:02] "GET / HTTP/1.1" 200 -
+2026-12-02 09:15:02,429 INFO: 172.17.0.1 - - [02/Dec/2026 09:15:02] "GET /static/css/main.css HTTP/1.1" 304 -
+2026-12-02 09:15:02,467 INFO: 172.17.0.1 - - [02/Dec/2026 09:15:02] "GET /favicon.ico HTTP/1.1" 404 -
+2026-12-02 09:15:06,428 INFO: 172.17.0.1 - - [02/Dec/2026 09:15:06] "GET /create HTTP/1.1" 200 -
+2026-12-02 09:15:06,452 INFO: 172.17.0.1 - - [02/Dec/2026 09:15:06] "GET /static/css/main.css HTTP/1.1" 304 -
+2026-12-02 09:15:22,883 INFO: 172.17.0.1 - - [02/Dec/2026 09:15:22] "POST /create HTTP/1.1" 302 -
+2026-12-02 09:15:22,885 INFO: 172.17.0.1 - - [02/Dec/2026 09:15:22] "GET / HTTP/1.1" 200 -
+2026-12-02 09:15:22,906 INFO: 172.17.0.1 - - [02/Dec/2026 09:15:22] "GET /static/css/main.css HTTP/1.1" 304 -
+2026-12-02 09:15:27,839 INFO: 172.17.0.1 - - [02/Dec/2026 09:15:27] "GET /7 HTTP/1.1" 200 -
+2026-12-02 09:15:27,859 INFO: 172.17.0.1 - - [02/Dec/2026 09:15:27] "GET /static/css/main.css HTTP/1.1" 304 -
+[2026-12-02 09:19:45,206] INFO in app: Status request successfull
+2026-12-02 09:19:45,206 INFO: Status request successfull
+2026-12-02 09:19:45,206 DEBUG: DEBUG message
+[2026-12-02 09:19:45,206] DEBUG in app: DEBUG message
+2026-12-02 09:19:45,207 INFO: 172.17.0.1 - - [02/Dec/2026 09:19:45] "GET /healthz HTTP/1.1" 200 -
+2026-12-02 09:39:37,114 INFO: Metrics request successful
+[2026-12-02 09:39:37,114] INFO in app: Metrics request successful
+2026-12-02 09:39:37,114 INFO: 172.17.0.1 - - [02/Dec/2026 09:39:37] "GET /metrics HTTP/1.1" 200 -
+2026-12-02 09:39:42,300 INFO: 172.17.0.1 - - [02/Dec/2026 09:39:42] "GET / HTTP/1.1" 200 -
+2026-12-02 09:39:42,313 INFO: 172.17.0.1 - - [02/Dec/2026 09:39:42] "GET /static/css/main.css HTTP/1.1" 304 -
+2026-12-02 09:41:54,218 INFO: 172.17.0.1 - - [02/Dec/2026 09:41:54] "GET /1 HTTP/1.1" 200 -
+2026-12-02 09:41:54,235 INFO: 172.17.0.1 - - [02/Dec/2026 09:41:54] "GET /static/css/main.css HTTP/1.1" 304 -
+2026-12-02 09:41:58,014 INFO: 172.17.0.1 - - [02/Dec/2026 09:41:58] "GET /11 HTTP/1.1" 404 -
+2026-12-02 09:41:58,035 INFO: 172.17.0.1 - - [02/Dec/2026 09:41:58] "GET /static/css/main.css HTTP/1.1" 304 -
