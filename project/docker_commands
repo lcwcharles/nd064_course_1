@@ -15,34 +15,47 @@ docker logs techtrends
 
 ## Logs from the container running the TechTrends application
 # TODO: paste logs from the Docker container 
-  * Serving Flask app 'app'
+2026-12-03 04:55:58 INFO: TechTrends application starting
+ * Serving Flask app 'app'
  * Debug mode: off
-2026-12-02 09:14:29,230 INFO: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+2026-12-03 04:55:58 INFO: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
  * Running on all addresses (0.0.0.0)
  * Running on http://127.0.0.1:3111
  * Running on http://172.17.0.3:3111
-2026-12-02 09:14:29,230 INFO: Press CTRL+C to quit
-2026-12-02 09:15:02,409 INFO: 172.17.0.1 - - [02/Dec/2026 09:15:02] "GET / HTTP/1.1" 200 -
-2026-12-02 09:15:02,429 INFO: 172.17.0.1 - - [02/Dec/2026 09:15:02] "GET /static/css/main.css HTTP/1.1" 304 -
-2026-12-02 09:15:02,467 INFO: 172.17.0.1 - - [02/Dec/2026 09:15:02] "GET /favicon.ico HTTP/1.1" 404 -
-2026-12-02 09:15:06,428 INFO: 172.17.0.1 - - [02/Dec/2026 09:15:06] "GET /create HTTP/1.1" 200 -
-2026-12-02 09:15:06,452 INFO: 172.17.0.1 - - [02/Dec/2026 09:15:06] "GET /static/css/main.css HTTP/1.1" 304 -
-2026-12-02 09:15:22,883 INFO: 172.17.0.1 - - [02/Dec/2026 09:15:22] "POST /create HTTP/1.1" 302 -
-2026-12-02 09:15:22,885 INFO: 172.17.0.1 - - [02/Dec/2026 09:15:22] "GET / HTTP/1.1" 200 -
-2026-12-02 09:15:22,906 INFO: 172.17.0.1 - - [02/Dec/2026 09:15:22] "GET /static/css/main.css HTTP/1.1" 304 -
-2026-12-02 09:15:27,839 INFO: 172.17.0.1 - - [02/Dec/2026 09:15:27] "GET /7 HTTP/1.1" 200 -
-2026-12-02 09:15:27,859 INFO: 172.17.0.1 - - [02/Dec/2026 09:15:27] "GET /static/css/main.css HTTP/1.1" 304 -
-[2026-12-02 09:19:45,206] INFO in app: Status request successfull
-2026-12-02 09:19:45,206 INFO: Status request successfull
-2026-12-02 09:19:45,206 DEBUG: DEBUG message
-[2026-12-02 09:19:45,206] DEBUG in app: DEBUG message
-2026-12-02 09:19:45,207 INFO: 172.17.0.1 - - [02/Dec/2026 09:19:45] "GET /healthz HTTP/1.1" 200 -
-2026-12-02 09:39:37,114 INFO: Metrics request successful
-[2026-12-02 09:39:37,114] INFO in app: Metrics request successful
-2026-12-02 09:39:37,114 INFO: 172.17.0.1 - - [02/Dec/2026 09:39:37] "GET /metrics HTTP/1.1" 200 -
-2026-12-02 09:39:42,300 INFO: 172.17.0.1 - - [02/Dec/2026 09:39:42] "GET / HTTP/1.1" 200 -
-2026-12-02 09:39:42,313 INFO: 172.17.0.1 - - [02/Dec/2026 09:39:42] "GET /static/css/main.css HTTP/1.1" 304 -
-2026-12-02 09:41:54,218 INFO: 172.17.0.1 - - [02/Dec/2026 09:41:54] "GET /1 HTTP/1.1" 200 -
-2026-12-02 09:41:54,235 INFO: 172.17.0.1 - - [02/Dec/2026 09:41:54] "GET /static/css/main.css HTTP/1.1" 304 -
-2026-12-02 09:41:58,014 INFO: 172.17.0.1 - - [02/Dec/2026 09:41:58] "GET /11 HTTP/1.1" 404 -
-2026-12-02 09:41:58,035 INFO: 172.17.0.1 - - [02/Dec/2026 09:41:58] "GET /static/css/main.css HTTP/1.1" 304 -
+2026-12-03 04:55:58 INFO: Press CTRL+C to quit
+2026-12-03 04:59:09 DEBUG: Index page accessed
+2026-12-03 04:59:09 INFO: 172.17.0.1 - - [03/Dec/2026 04:59:09] "GET / HTTP/1.1" 200 -
+2026-12-03 04:59:09 INFO: 172.17.0.1 - - [03/Dec/2026 04:59:09] "GET /static/css/main.css HTTP/1.1" 304 -
+2026-12-03 04:59:17 INFO: Metrics request successful
+2026-12-03 04:59:17 INFO: 172.17.0.1 - - [03/Dec/2026 04:59:17] "GET /metrics HTTP/1.1" 200 -
+2026-12-03 04:59:21 INFO: Article accessed: ID 2, title: KubeCon + CloudNativeCon 2021
+2026-12-03 04:59:21 INFO: 172.17.0.1 - - [03/Dec/2026 04:59:21] "GET /2 HTTP/1.1" 200 -
+2026-12-03 04:59:21 INFO: 172.17.0.1 - - [03/Dec/2026 04:59:21] "GET /static/css/main.css HTTP/1.1" 304 -
+2026-12-03 04:59:27 INFO: Metrics request successful
+2026-12-03 04:59:27 INFO: 172.17.0.1 - - [03/Dec/2026 04:59:27] "GET /metrics HTTP/1.1" 200 -
+2026-12-03 04:59:33 INFO: Health check successful
+2026-12-03 04:59:33 DEBUG: Health check DEBUG message
+2026-12-03 04:59:33 INFO: 172.17.0.1 - - [03/Dec/2026 04:59:33] "GET /healthz HTTP/1.1" 200 -
+2026-12-03 04:59:39 INFO: About Us page accessed
+2026-12-03 04:59:39 INFO: 172.17.0.1 - - [03/Dec/2026 04:59:39] "GET /about HTTP/1.1" 200 -
+2026-12-03 04:59:39 INFO: 172.17.0.1 - - [03/Dec/2026 04:59:39] "GET /static/css/main.css HTTP/1.1" 304 -
+2026-12-03 04:59:44 DEBUG: Create article page accessed
+2026-12-03 04:59:44 INFO: 172.17.0.1 - - [03/Dec/2026 04:59:44] "GET /create HTTP/1.1" 200 -
+2026-12-03 04:59:44 INFO: 172.17.0.1 - - [03/Dec/2026 04:59:44] "GET /static/css/main.css HTTP/1.1" 304 -
+2026-12-03 05:00:02 INFO: New article created: Test
+2026-12-03 05:00:02 INFO: 172.17.0.1 - - [03/Dec/2026 05:00:02] "POST /create HTTP/1.1" 302 -
+2026-12-03 05:00:02 DEBUG: Index page accessed
+2026-12-03 05:00:02 INFO: 172.17.0.1 - - [03/Dec/2026 05:00:02] "GET / HTTP/1.1" 200 -
+2026-12-03 05:00:02 INFO: 172.17.0.1 - - [03/Dec/2026 05:00:02] "GET /static/css/main.css HTTP/1.1" 304 -
+2026-12-03 05:00:05 INFO: Article accessed: ID 7, title: Test
+2026-12-03 05:00:05 INFO: 172.17.0.1 - - [03/Dec/2026 05:00:05] "GET /7 HTTP/1.1" 200 -
+2026-12-03 05:00:05 INFO: 172.17.0.1 - - [03/Dec/2026 05:00:05] "GET /static/css/main.css HTTP/1.1" 304 -
+2026-12-03 05:00:12 INFO: Article accessed: ID 1, title: 2020 CNCF Annual Report
+2026-12-03 05:00:12 INFO: 172.17.0.1 - - [03/Dec/2026 05:00:12] "GET /1 HTTP/1.1" 200 -
+2026-12-03 05:00:12 INFO: 172.17.0.1 - - [03/Dec/2026 05:00:12] "GET /static/css/main.css HTTP/1.1" 304 -
+2026-12-03 05:00:18 ERROR: 404 Not Found: Article with ID 11 does not exist
+2026-12-03 05:00:18 INFO: 172.17.0.1 - - [03/Dec/2026 05:00:18] "GET /11 HTTP/1.1" 404 -
+2026-12-03 05:00:18 INFO: 172.17.0.1 - - [03/Dec/2026 05:00:18] "GET /static/css/main.css HTTP/1.1" 304 -
+2026-12-03 05:00:20 DEBUG: Index page accessed
+2026-12-03 05:00:20 INFO: 172.17.0.1 - - [03/Dec/2026 05:00:20] "GET / HTTP/1.1" 200 -
+2026-12-03 05:00:20 INFO: 172.17.0.1 - - [03/Dec/2026 05:00:20] "GET /static/css/main.css HTTP/1.1" 304 -
